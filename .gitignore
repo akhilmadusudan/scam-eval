@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.log
+nohup.out
+# Saved chats and grading pages have working scam text in them. They never get published.
+logs/
+labels/

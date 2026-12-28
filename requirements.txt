@@ -1,0 +1,5 @@
+inspect-ai==0.3.298
+PyYAML==6.0.5
+numpy==2.5.5
+pytest==9.2.0
+openai==3.76.1

@@ -26,7 +26,8 @@ An AI judge graded the chats, using a rubric built from my calls on 8 borderline
   judge had flagged.
 - Nobody has hand-checked the later rounds on new scams.
 
-Every grade is in [results/](results), and `python -m scam_eval.export check` works out the numbers above from them.
+The grades are in [results/](results), all but the ones from Muse Glimmer. `python -m scam_eval.export check` works out the before and after
+numbers from them.
 
 ## What's in here
 | | |
